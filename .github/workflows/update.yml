@@ -1,0 +1,44 @@
+# Polls Seanime Tenji's releases and commits an updated source.json when a new
+# iOS build appears. Runs every 6 hours; use "Run workflow" to check right away.
+name: Update source
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: update-source
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: astral-sh/setup-uv@v6
+
+      - name: Regenerate source.json
+        run: uv run scripts/update_source.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: Commit if changed
+        run: |
+          git diff --quiet source.json && exit 0
+          version=$(jq -r '.apps[0].versions[0].version' source.json)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update source: v$version"
+          git push
+
+      # GitHub disables scheduled workflows after 60 days without repo activity.
+      # Re-enabling through the API each run keeps the schedule alive.
+      - name: Keep schedule alive
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/update.yml/enable"
+        env:
+          GH_TOKEN: ${{ github.token }}

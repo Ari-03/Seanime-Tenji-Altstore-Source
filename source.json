@@ -1,0 +1,86 @@
+{
+  "name": "Seanime Tenji",
+  "identifier": "com.ari03.seanime-tenji-source",
+  "sourceURL": "https://raw.githubusercontent.com/Ari-03/Seanime-Tenji-Altstore-Source/main/source.json",
+  "subtitle": "Unofficial auto-updating source for Seanime Tenji",
+  "description": "Unofficial source that tracks the iOS releases of Seanime Tenji from github.com/5rahim/seanime-tenji. Downloads come straight from the official GitHub releases. Not affiliated with the Seanime developers.",
+  "iconURL": "https://raw.githubusercontent.com/Ari-03/Seanime-Tenji-Altstore-Source/main/assets/icon.png",
+  "website": "https://seanime.app/docs/tenji/",
+  "tintColor": "#6152d9",
+  "featuredApps": [
+    "app.seanime.tenji"
+  ],
+  "apps": [
+    {
+      "name": "Seanime Tenji",
+      "bundleIdentifier": "app.seanime.tenji",
+      "developerName": "5rahim",
+      "subtitle": "Mobile client for your Seanime server",
+      "localizedDescription": "Seanime Tenji is the mobile client for your Seanime media server. Stream anime with the built-in player, read manga, and download episodes for offline viewing.\n\nRequires a running Seanime server: https://seanime.app",
+      "iconURL": "https://raw.githubusercontent.com/Ari-03/Seanime-Tenji-Altstore-Source/main/assets/icon.png",
+      "tintColor": "#6152d9",
+      "category": "entertainment",
+      "screenshots": [],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSLocalNetworkUsageDescription": "Seanime needs local network access to connect to your server on your home network.",
+          "NSMotionUsageDescription": "Allow Seanime to access your device motion"
+        }
+      },
+      "versions": [
+        {
+          "version": "0.4.0",
+          "buildVersion": "24",
+          "date": "2026-10-31T18:58:14Z",
+          "localizedDescription": "• 🦺 Player: Fixed the app freezing when a video stalls\n• 🦺 Player: Fixed stream request headers containing commas\n• 🦺 Player: Fixed preferred subtitle language not applying to subtitles added after the video loads\n• 🦺 Player: Fixed Up next countdown cancelling at the end of an episode\n• 🦺 Playback: Fixed episodes marked as watched when a stream fails\n• 🦺 Download: Fixed batch torrents starting a stream instead of downloading\n• 🦺 Server: Fixed getting sent back to the setup screen after connecting\n• ⬆️ Upgraded to React Native 0.88 / Expo SDK 58",
+          "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.4.0-24.24-20261031-cc29022/seanime-tenji-v0.4.0-24-20261031-cc29022.ipa",
+          "size": 33505178,
+          "sha256": "ae54f72632c4672d44baaca53793d98d4eefab76570936cb963c0c7bd7b6e13c",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.3.0",
+          "buildVersion": "23",
+          "date": "2026-07-25T14:33:11Z",
+          "localizedDescription": "• 🎉 New Releases: AndroidTV and tvOS\n• ⚡️ Player: Buffered progress in seek bar\n• ⚡️ Player: Playback stats\n• ⬆️ Upgraded to React Native 0.85 / Expo SDK 56",
+          "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.3.0-23.23-20260725-c8f8db6/seanime-tenji-v0.3.0-23-20260725-c8f8db6.ipa",
+          "size": 35117815,
+          "sha256": "647b70c0a90b96b67927337f7bf672262abc44ab4691978098612b3752600061",
+          "minOSVersion": "16.4"
+        },
+        {
+          "version": "0.2.0",
+          "buildVersion": "22",
+          "date": "2026-07-17T10:57:31Z",
+          "localizedDescription": "• ⚡️ UI: Handling of larger screen sizes\n• ⚡️ Playback: Support watching downloaded episodes in external player\n• ⚡️ Player(iOS): Pause playback when phone locks\n• ⚡️ Torrent streaming: Preload next episode when enabled\n• ⚡️ Debrid streaming: Show cached torrent indicator\n• ⚡️ Discover: Aired Recently section\n• ⚡️ Schedule: Missing and upcoming episodes\n• ⚡️ Search: Tag and minimum score filters\n• ⚡️ My List: Tag filters\n• 🦺 Download: Handling of episodes with multiple files\n• 🦺 Playback: Fixed continuity updates using stale progress\n• 🦺 Settings: Refresh app data when server settings change\n• 🦺 Discover: Fixed sections loading the wrong data\n• 🦺 UI: Restrict anime entry bottom bar width on larger screens\n• 🦺 Core: Added cancellation and timeout handling\n• 🦺 Core: Refactored websocket handling",
+          "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.2.0-22.22-20260717-dfb4f7b/seanime-tenji-v0.2.0-22-20260717-01febc7.ipa",
+          "size": 31464329,
+          "sha256": "759520b66b46bf2af0ff5bb5fcca51f05ce6ad649ff32e40b08f11bf0d1a1fe2",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.21",
+          "buildVersion": "21",
+          "date": "2026-06-15T17:18:15Z",
+          "localizedDescription": "• ⚡️ Refactored support for mobile server downloads\n• 🦺 iOS: Potential fix for orientation restoration issues",
+          "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.1.21-21.21-20260615-84ccb15/seanime-tenji-v0.1.21-21-20260615-84ccb15.ipa",
+          "size": 31412584,
+          "sha256": "b3ce3abb642a1263b77f370d6761631ba47d60ebb8be6e56d31673ee08e195e5",
+          "minOSVersion": "15.1"
+        },
+        {
+          "version": "0.1.20",
+          "buildVersion": "20",
+          "date": "2026-06-04T09:03:35Z",
+          "localizedDescription": "• 🎉 Alpha release",
+          "downloadURL": "https://github.com/5rahim/seanime-tenji/releases/download/v0.1.20-20.20-20260604-701d1cb/seanime-tenji-v0.1.20-20-20260604-701d1cb.ipa",
+          "size": 31369034,
+          "sha256": "c181c4d5011f724c21b17a03b3f3db62e9975297a13bcab85a89094aef27bc96",
+          "minOSVersion": "15.1"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
